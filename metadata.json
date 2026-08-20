@@ -1,0 +1,6 @@
+{
+  "name": "AMF Sweet Pops - Pâtisserie Artisanale Yaoundé",
+  "description": "Site vitrine one-page pour AMF Sweet Pops, pâtisserie artisanale à Yaoundé spécialisée en Cake Pops et Magnum Cakes d'exception par Alima Mballa Françoise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
